@@ -1,66 +1,130 @@
-# Hi, I'm Kuldeep Singh 👋
+<div align="center">
 
-**Data Analyst** — Python · SQL · Excel · Power BI · Looker Studio
+# Kuldeep Singh
 
-I turn messy data into clean datasets, clear reports and dashboards people actually use.
+### Data Analyst · Python · SQL · Excel · Power BI
 
-🔗 **[View my portfolio](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/)**
+*I turn messy data into clean datasets, clear reports and dashboards people actually use.*
+
+**[🌐 Portfolio](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/)** &nbsp;·&nbsp; **[📧 Email](mailto:professiionaldev@gmail.com)** &nbsp;·&nbsp; **[💬 WhatsApp](https://wa.me/919628502881)** &nbsp;·&nbsp; **[💼 LinkedIn](https://www.linkedin.com/in/kuldeep-singh-04a759411)**
+
+</div>
 
 ---
 
-## What I do
+## 🚀 Featured Projects
 
-| Area | Work |
+<table>
+<tr>
+<td width="50%" valign="top">
+
+### 📊 Power BI — Hospitality Revenue Insights
+Executive dashboard for a hotel chain: **RevPAR, ADR, occupancy %, realisation %**, 7-day rolling averages and competitor benchmarking.
+
+**Tech:** `Power BI` · `DAX` · `Power Query` · `Star schema`
+
+**[View project »](https://github.com/KuldeepSingh-Data-Analyst/PowerBi_Projects)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🫀 Heart Failure Prediction (ML)
+Supervised ML on clinical records — preprocessing, feature scaling, model comparison and visualisation.
+
+**Tech:** `Python` · `scikit-learn` · `Pandas` · `Matplotlib`
+
+**[View project »](https://github.com/KuldeepSingh-Data-Analyst/heart_failure_prediction_ml)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🏠 Airbnb NYC 2019 — EDA
+Exploratory analysis of **~49,000 listings / 16 columns** — price and neighbourhood patterns, host behaviour, availability trends.
+
+**Tech:** `Python` · `Pandas` · `Matplotlib`
+
+**[View project »](https://github.com/KuldeepSingh-Data-Analyst/air_bnb_project)**
+
+</td>
+<td width="50%" valign="top">
+
+### ⚙️ Informatica ETL — Customer Churn
+End-to-end ETL pipeline: extraction, transformation, filtering, aggregation, ranking and reporting.
+
+**Tech:** `Informatica PowerCenter` · `SQL`
+
+**[View project »](https://github.com/KuldeepSingh-Data-Analyst/informatica-learning)**
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🤖 AI Review-Response Automation
+Automated replies to customer reviews with **n8n + OpenAI + PostgreSQL** — negative reviews routed for human approval.
+
+**Tech:** `n8n` · `OpenAI` · `PostgreSQL`
+
+**[View project »](https://github.com/KuldeepSingh-Data-Analyst/shawarma-review-automation)**
+
+</td>
+<td width="50%" valign="top">
+
+### 🧹 Data Cleaning Samples
+Messy CSV → validated dataset: mixed date formats and currency strings normalised, duplicates removed, invalid rows **flagged not deleted**, with a full audit log.
+
+**Tech:** `Python` · `Pandas`
+
+**[View project »](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/samples/03-data-cleaning/cleaning_log.md)**
+
+</td>
+</tr>
+</table>
+
+---
+
+## 🛠 Toolkit
+
+| Category | Tools |
 |---|---|
-| **Excel / Sheets automation** | Formulas, pivot tables, auto-updating reports, macros/VBA |
-| **Python analysis** | Pandas, NumPy — cleaning, merging, summary stats, charts |
-| **SQL** | Joins, aggregation, window functions, report-ready query sets |
-| **Dashboards** | Power BI, Google Looker Studio (sales, inventory, ops KPIs) |
-| **Data cleaning** | Messy CSV/Excel → validated dataset + audit log |
+| **Languages** | Python, SQL |
+| **Analysis** | Pandas, NumPy, Matplotlib, Seaborn, scikit-learn |
+| **BI & Dashboards** | Power BI (DAX, Power Query), Google Looker Studio |
+| **Spreadsheets** | Excel (formulas, pivot tables, macros/VBA), Google Sheets |
+| **Data Engineering** | Informatica PowerCenter (ETL), n8n automation |
+| **Other** | Git, Jupyter, PostgreSQL |
 
 ---
 
-## Sample projects
+## 💼 Services
 
-### 1. Sales Analysis — Python data cleaning & revenue breakdown
-Cleaned 30 orders across 4 regions, excluded cancelled orders, computed revenue, units and average order value, then wrote a one-page report with 5 insights.
-
-**Result:** ₹62,320 revenue analysed · South region 36.7% · top product ₹16,650
-
-[→ Code & report](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/samples/01-sales-analysis/sales_report.md)
-
-### 2. Inventory Dashboard — KPIs, reorder flags & stock value
-Built an inventory table with closing stock, status (OK / REORDER) and stock value for 10 SKUs, flagged items at reorder level and identified slow movers.
-
-**Result:** ₹81,134 stock value tracked · 3 items flagged for immediate reorder
-
-[→ Code & report](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/samples/02-inventory-dashboard/dashboard_report.md)
-
-### 3. Data Cleaning Script — normalise, dedupe, validate & audit
-Took a messy customer CSV (mixed date formats, currency strings, duplicates, missing emails) and produced a clean dataset with flags and a full change log.
-
-**Result:** 11 rows → 10 clean rows · 1 duplicate removed · 3 invalid rows flagged, not deleted
-
-[→ Code & change log](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/samples/03-data-cleaning/cleaning_log.md)
+- **Excel / Sheets automation** — formulas, pivot tables, auto-updating reports, macros
+- **Python data analysis** — cleaning, merging, summary statistics, charts
+- **SQL** — joins, aggregation, window functions, report-ready queries
+- **Dashboards** — Power BI / Looker Studio for sales, inventory and ops KPIs
+- **Data cleaning** — messy CSV/Excel → validated datasets with an audit log
+- **Reporting** — one-page business reports non-technical people understand
 
 ---
 
-## How I work
+## 📈 GitHub Stats
 
-1. You send a sample of the data and what you want to know
-2. I reply with a fixed price, timeline and exactly what you'll get
-3. I share a first draft early so you can check the direction
-4. Delivery = clean data + documented script + plain-language report
+<div align="center">
 
-I care about accuracy, clear communication and deadlines. If something in your data looks wrong, I'll tell you rather than hide it.
+![Kuldeep's GitHub stats](https://github-readme-stats.vercel.app/api?username=KuldeepSingh-Data-Analyst&show_icons=true&hide_border=true&title_color=1f6feb&icon_color=1f6feb)
+
+![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=KuldeepSingh-Data-Analyst&layout=compact&hide_border=true&title_color=1f6feb)
+
+</div>
 
 ---
 
-## Get in touch
+<div align="center">
 
-📧 [professiionaldev@gmail.com](mailto:professiionaldev@gmail.com)
-💬 [WhatsApp](https://wa.me/919628502881)
-💼 [LinkedIn](https://www.linkedin.com/in/kuldeep-singh-04a759411)
-🌐 [Portfolio](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/)
+**Open to freelance & full-time data analyst roles.**
 
-*Available for short projects and ongoing data work.*
+**[📧 professiionaldev@gmail.com](mailto:professiionaldev@gmail.com)** · **[💬 +91 96285 02881](https://wa.me/919628502881)** · **[🌐 Portfolio](https://kuldeepsingh-data-analyst.github.io/kuldeep-portfolio/)**
+
+</div>
